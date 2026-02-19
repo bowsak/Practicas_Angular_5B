@@ -1,0 +1,18 @@
+<div class="container text-center">
+    <h1>Event Binging en Angular</h1>
+    <br>
+    <div class="d-flex justify-content-center mt-3">
+        <button class="btn btn-primary me-2" (click)="mostrarMensaje()">
+            Mostrar mensaje
+        </button>
+
+        <button class="btn btn-danger" (click)="researMensaje()">
+            Recetar mensaje
+        </button>
+
+    </div>
+
+    <div class="alert alert-success mt-4 mx-auto w-50">
+        {{mensaje}}
+    </div>
+</div>
